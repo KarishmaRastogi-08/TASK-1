@@ -1,0 +1,1 @@
+BMI Calculator is a Python application that calculates a user's Body Mass Index (BMI) using weight and height. It classifies the BMI into health categories such as Underweight, Normal, Overweight, and Obese. The project includes input validation and provides accurate results through a simple interface.
